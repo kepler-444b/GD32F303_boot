@@ -81,18 +81,18 @@ virtualFolder:
         - path: ../../Source/bsp/bsp_flash/bsp_flash.c
         - path: ../../Source/bsp/bsp_flash/bsp_flash.h
       folders: []
-    - name: ::CMSIS
-      files: []
-      folders: []
-    - name: App
+    - name: APP
       files:
         - path: ../../Source/app/app_md5.c
         - path: ../../Source/app/app_md5.h
       folders: []
+    - name: ::CMSIS
+      files: []
+      folders: []
 dependenceList: []
 outDir: build
 miscInfo:
-  uid: 217011e976fdaec97e30211f0afa2f1b
+  uid: 7ba599dc3384232c0a6505a6f0d9103f
 targets:
   GD32F30X_HD:
     cppPreprocessAttrs:
@@ -122,6 +122,7 @@ targets:
           afterBuildTasks: []
           asm-compiler:
             $use: asm-auto
+            defines: []
             misc-controls: ""
           beforeBuildTasks: []
           c/cpp-compiler:
@@ -170,7 +171,7 @@ targets:
             - id: 1
               isChecked: true
               mem:
-                size: "0xc000"
+                size: "0x10000"
                 startAddr: "0x20000000"
               noInit: false
               tag: IRAM
@@ -223,7 +224,7 @@ targets:
         baseAddr: ""
         bin: ""
         cpuInfo:
-          cpuName: GD32F303VCT6
+          cpuName: GD32F303VET6
           vendor: GigaDevice
         otherCmds: ""
         proType: 1
